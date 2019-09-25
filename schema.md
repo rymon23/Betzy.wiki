@@ -30,12 +30,22 @@
 * body can be blank
 * index on [:user_id , :item_id], unique: true
 
+## **items**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null, indexed, unique      |
+| url         | string    | not null                       |
+| body        | text      | not null                       |
+| price       | decimal   | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* author_id references users
+* index on author_id
+* url points to image of item
+
 ## **comments**
 author_id references users
 index on author_id
-
-## **items**
-author_id references users
-index on author_id
-
-
