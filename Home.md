@@ -4,8 +4,8 @@ Welcome to the Betzy wiki!
 
 [Betzy Live](https://github.com/rymon23/Betzy/wiki/_new)
 
-* MVP list
-* Schema
-*  Sample State
-* Frontend routes and components
-* Backend routes
+* [MVP list](https://github.com/rymon23/Betzy/wiki/mvp-list)
+* [Schema](https://github.com/rymon23/Betzy/wiki/schema)
+* [Sample State](https://github.com/rymon23/Betzy/wiki/sample-state)
+* [Frontend routes and components](https://github.com/rymon23/Betzy/wiki/frontend-routes)
+* [Backend routes](https://github.com/rymon23/Betzy/wiki/backend-routes)
