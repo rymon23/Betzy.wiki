@@ -46,6 +46,3 @@
 * index on author_id
 * url points to image of item
 
-## **comments**
-author_id references users
-index on author_id
