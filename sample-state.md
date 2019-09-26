@@ -10,7 +10,7 @@
       23: {
         id: 23,
         username: "bob_dob",
-        authoredItemIds: [2],  
+        authoredItemIds: [2, 5],  
         authoredRatingIds: [9]
       }
     },
