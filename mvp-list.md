@@ -12,6 +12,7 @@ Betzy is a clone of Etzy, and is an online marketplace for art and unusual, nich
 ### 4. Ratings (10/06/2019, 2 days)
 * Logged in users can rate and comment on items they have purchased
 * The the total ratings, average rating and comments are displayed for each item
+* Users can give a rating without any comment in the body.
 ### 5. Dashboard and Profile (10/08/2018, 2 day)
 * Users have a private dashboard of other user's advertised items
 * Users have a public profile of their own items
