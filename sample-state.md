@@ -53,7 +53,7 @@
         user_id: 8,
         item_id: 2,
         stars: 2,
-        body: "though i would like it more"
+        body: "thought i would like it more"
       },
       13: {
         id: 13
