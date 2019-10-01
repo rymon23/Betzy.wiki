@@ -46,3 +46,8 @@
 * index on author_id
 * url points to image of item
 
+## shopping_cards
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
