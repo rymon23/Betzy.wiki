@@ -10,7 +10,7 @@ Betzy is a clone of Etzy, and is an online marketplace for art and unusual, nich
 * Users can view a list of items
 * Logged in users can edit their existing items
 ### 4.Shopping Cart (10/5/2019 1 day)
-* Logged in users can add or remove items to their shopping cart and continue to purchasing stage
+* Logged in users can add or remove items in their shopping cart and proceed to checkout
 ### 5. Ratings (10/06/2019, 2 days)
 * Logged in users can rate and comment on items they have purchased
 * The the total ratings, average rating and comments are displayed for each item
