@@ -21,19 +21,31 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
-| image_url   | string    | not null                       |
 | description | text      | not null                       |
 | price       | decimal   | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
+| store_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* author_id references users
-* index on author_id
-* image_url points to image of item
+* store_id references stores
+* index on store_id
 * has_many :line_items
 * has_many :reviews
-* belongs_to :user, foreign_key: author_id
+* belongs_to :store, foreign_key: store_id
+
+## **stores**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | text      | not null                       |
+| owner_id    | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* owner_id references users
+* index on owner_id
+* has_many :products
+* belongs_to :user, foreign_key: owner_id
 
 ## **reviews**
 | column name  | data type | details                        |
