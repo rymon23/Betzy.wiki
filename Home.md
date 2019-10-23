@@ -2,7 +2,7 @@ Welcome to the Betzy wiki!
 
 # Betzy Design Documents
 
-[Betzy Live](https://github.com/rymon23/Betzy/wiki/_new)
+[Betzy Live](https://betzy.herokuapp.com)
 
 * [MVP list](https://github.com/rymon23/Betzy/wiki/mvp-list)
 * [Schema](https://github.com/rymon23/Betzy/wiki/schema)
